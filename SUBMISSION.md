@@ -1,6 +1,6 @@
 # Structured skill submission
 
-Use the issue form or the marketplace draft generator. Both produce the following headings in order, with exactly one value line below each heading. Use the full lowercase commit SHA. The marketplace verifies the public GitHub repository, stable numeric identity, commit, tree, license, and SKILL.md independently.
+Use the issue form or the marketplace draft generator. Both produce the following headings in order. Only Additional agents can span multiple lines. Use the full lowercase commit SHA. The marketplace independently verifies the public GitHub repository, stable numeric identity, commit, tree, license, and SKILL.md. The reviewed SKILL.md supplies the listing name and description.
 
 | Heading | Value |
 | --- | --- |
@@ -9,8 +9,8 @@ Use the issue form or the marketplace draft generator. Both produce the followin
 | Full commit SHA | 40 lowercase hexadecimal characters |
 | License | SPDX identifier also declared in SKILL.md |
 | Category | Development, Security, DevOps or Productivity |
-| Compatible agents | One or more of Claude Code, Codex, GitHub Copilot and Gemini CLI, separated by commas |
-| Compatibility evidence | One public HTTPS link to a README section, CI run, or public test notes covering each selected agent at the pinned commit |
+| Compatible agents | Optional selection of Claude Code, Codex, GitHub Copilot, Gemini CLI and Kiro |
+| Additional agents | Optional custom names separated by commas or new lines, up to 1,000 characters |
 | Required permissions | One line describing file, network and tool access, or None |
 | Distribution rights | Checked confirmation from the form |
 

@@ -4,7 +4,7 @@ title: "[Submission] "
 body:
   - type: markdown
     attributes:
-      value: This issue is public. Omit personal contact details, credentials and private evidence. Reviewers read name and description from SKILL.md at the pinned commit.
+      value: This issue is public. Omit personal contact details, credentials and private evidence. The listing name and description come from the reviewed SKILL.md at the pinned commit.
   - type: input
     id: source
     attributes:
@@ -44,18 +44,15 @@ body:
     id: agent
     attributes:
       label: Compatible agents
-      description: Select every agent you tested with this commit.
+      description: Select any agents the skill is intended to support. Reviewers verify compatibility before publication.
       multiple: true
-      options: [Claude Code, Codex, GitHub Copilot, Gemini CLI]
-    validations:
-      required: true
-  - type: input
-    id: compatibility
+      options: [Claude Code, Codex, GitHub Copilot, Gemini CLI, Kiro]
+  - type: textarea
+    id: otherAgents
     attributes:
-      label: Compatibility evidence
-      description: Provide one public HTTPS link to a README section, CI run, or public test notes showing how you tested this commit with each selected agent.
-    validations:
-      required: true
+      label: Additional agents
+      description: Optional. Separate custom names with commas or put each name on a new line. Use up to 1,000 characters.
+      placeholder: Cursor, Cline, OpenCode
   - type: input
     id: permissions
     attributes:
