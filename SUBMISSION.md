@@ -9,8 +9,8 @@ Use the issue form or the marketplace draft generator. Both produce the followin
 | Full commit SHA | 40 lowercase hexadecimal characters |
 | License | SPDX identifier also declared in SKILL.md |
 | Category | Development, Security, DevOps or Productivity |
-| Compatible agent | Claude Code, Codex, GitHub Copilot or Gemini CLI |
-| Compatibility evidence | One public HTTPS link |
+| Compatible agents | One or more of Claude Code, Codex, GitHub Copilot and Gemini CLI, separated by commas |
+| Compatibility evidence | One public HTTPS link to a README section, CI run, or public test notes covering each selected agent at the pinned commit |
 | Required permissions | One line describing file, network and tool access, or None |
 | Distribution rights | Checked confirmation from the form |
 

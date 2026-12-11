@@ -43,7 +43,9 @@ body:
   - type: dropdown
     id: agent
     attributes:
-      label: Compatible agent
+      label: Compatible agents
+      description: Select every agent you tested with this commit.
+      multiple: true
       options: [Claude Code, Codex, GitHub Copilot, Gemini CLI]
     validations:
       required: true
@@ -51,7 +53,7 @@ body:
     id: compatibility
     attributes:
       label: Compatibility evidence
-      description: Provide one public HTTPS link documenting a compatibility check.
+      description: Provide one public HTTPS link to a README section, CI run, or public test notes showing how you tested this commit with each selected agent.
     validations:
       required: true
   - type: input
