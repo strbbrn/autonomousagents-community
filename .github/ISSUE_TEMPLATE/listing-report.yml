@@ -1,0 +1,25 @@
+name: Report a listing problem
+description: Report a broken download or incorrect public metadata
+title: "[Listing report] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Keep suspected malicious content, credentials, personal information and exploitable details out of this form.
+  - type: input
+    id: listing
+    attributes:
+      label: Marketplace listing URL
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Affected version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Broken link or incorrect metadata
+    validations:
+      required: true

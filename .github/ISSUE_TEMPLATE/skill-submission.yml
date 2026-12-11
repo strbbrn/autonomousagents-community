@@ -1,0 +1,70 @@
+name: Submit a skill
+description: Propose a free GitHub-hosted skill for manual review
+title: "[Submission] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Omit personal contact details, credentials and private evidence. Reviewers read name and description from SKILL.md at the pinned commit.
+  - type: input
+    id: source
+    attributes:
+      label: Public source repository
+      placeholder: https://github.com/owner/skill
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Proposed version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Full commit SHA
+      description: Enter the full 40-character lowercase commit SHA.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: MIT
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Development, Security, DevOps, Productivity]
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Compatible agent
+      options: [Claude Code, Codex, GitHub Copilot, Gemini CLI]
+    validations:
+      required: true
+  - type: input
+    id: compatibility
+    attributes:
+      label: Compatibility evidence
+      description: Provide one public HTTPS link documenting a compatibility check.
+    validations:
+      required: true
+  - type: input
+    id: permissions
+    attributes:
+      label: Required permissions
+      description: State None or summarize file, network and tool access in one line.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Distribution rights
+      options:
+        - label: I confirm I have the right to submit this skill for public distribution.
+          required: true
