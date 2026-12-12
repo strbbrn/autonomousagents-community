@@ -4,7 +4,7 @@ Use the issue form or the marketplace draft generator. Both produce the followin
 
 | Heading | Value |
 | --- | --- |
-| Public source repository | Public `https://github.com/owner/repository` with a root SKILL.md. Paste the URL as displayed by GitHub. |
+| Public source repository | Public `https://github.com/owner/repository` with one or more SKILL.md files. Paste the URL as displayed by GitHub. |
 | Proposed version | Version beginning with a digit and containing up to 64 letters, digits, periods, plus signs or hyphens |
 | Full commit SHA | 40 lowercase hexadecimal characters |
 | License | SPDX identifier also declared in SKILL.md |
