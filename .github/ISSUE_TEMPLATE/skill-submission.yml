@@ -9,6 +9,7 @@ body:
     id: source
     attributes:
       label: Public source repository
+      description: Use a public repository with a SKILL.md file at its root. You can paste the address as GitHub displays it.
       placeholder: https://github.com/owner/skill
     validations:
       required: true
